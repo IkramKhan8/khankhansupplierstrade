@@ -1,0 +1,20 @@
+{
+  "name": "Khan & Khan Suppliers & Trade",
+  "short_name": "Khan & Khan",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#15202E",
+  "theme_color": "#15202E",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

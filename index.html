@@ -1,645 +1,385 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-multipage data-page="home">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khan &amp; Khan Suppliers &amp; Trade (Pvt.) Ltd. — Tender-Ready Supply Partner, Islamabad</title>
-<meta name="description" content="Khan &amp; Khan Suppliers &amp; Trade (Private) Limited — SECP-incorporated, FBR-registered general order supplier in Islamabad. General supplies, electronics, office stationery and appliances for government and corporate procurement.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0B1B2B;
-    --ink-2:#0F273D;
-    --ink-3:#183350;
-    --steel:#93A6B8;
-    --steel-lt:#C4D0DB;
-    --paper:#F3F6F9;
-    --paper-2:#E7EDF3;
-    --line:#DCE4EC;
-    --brass:#C89A3B;
-    --brass-lt:#E7C978;
-    --brass-deep:#A67C24;
-    --white:#FFFFFF;
-    --text:#0E1B27;
-    --muted:#5E6F7E;
-    --muted-dk:#93A3B2;
-    --ok:#2E8B57;
-    --shadow:0 22px 60px -24px rgba(11,27,43,.45);
-    --shadow-sm:0 10px 30px -14px rgba(11,27,43,.3);
-    --r:14px;
-    --maxw:1160px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"IBM Plex Sans",system-ui,sans-serif;
-    color:var(--text);
-    background:var(--white);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif;line-height:1.08;letter-spacing:-.01em}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-  .mono{font-family:"IBM Plex Mono",monospace}
-  .eyebrow{
-    font-family:"IBM Plex Mono",monospace;
-    font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--brass-deep);display:inline-flex;align-items:center;gap:10px;
-  }
-  .eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);display:inline-block}
-  .eyebrow.on-dark{color:var(--brass-lt)}
-  .eyebrow.on-dark::before{background:var(--brass)}
-
-  /* ---------- NAV ---------- */
-  header.nav{
-    position:fixed;top:0;left:0;right:0;z-index:100;
-    background:rgba(11,27,43,.72);backdrop-filter:blur(14px);
-    border-bottom:1px solid rgba(255,255,255,.08);
-    transition:background .3s ease;
-  }
-  header.nav.scrolled{background:rgba(11,27,43,.96)}
-  .nav-inner{max-width:var(--maxw);margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:28px}
-  .brand{display:flex;align-items:center;gap:12px;color:#fff}
-  .brand .mark{width:42px;height:42px;flex:none}
-  .brand-txt{display:flex;flex-direction:column;line-height:1}
-  .brand-txt .n{font-family:"Space Grotesk";font-weight:700;font-size:1.02rem;letter-spacing:.01em}
-  .brand-txt .n b{color:var(--brass-lt);font-weight:700}
-  .brand-txt .s{font-family:"IBM Plex Mono";font-size:.56rem;letter-spacing:.34em;color:var(--steel);text-transform:uppercase;margin-top:3px}
-  nav.links{margin-left:auto;display:flex;align-items:center;gap:6px}
-  nav.links a{
-    color:var(--steel-lt);font-size:.9rem;font-weight:500;padding:9px 14px;border-radius:8px;transition:.18s;
-  }
-  nav.links a:hover{color:#fff;background:rgba(255,255,255,.06)}
-  .btn{
-    display:inline-flex;align-items:center;gap:9px;font-family:"Space Grotesk";font-weight:600;
-    font-size:.9rem;padding:11px 20px;border-radius:10px;cursor:pointer;border:1px solid transparent;transition:.2s;white-space:nowrap;
-  }
-  .btn-gold{background:linear-gradient(135deg,var(--brass-lt),var(--brass));color:#20160a;box-shadow:0 8px 22px -10px rgba(200,154,59,.7)}
-  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(200,154,59,.85)}
-  .btn-ghost{border-color:rgba(255,255,255,.24);color:#fff}
-  .btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4)}
-  .btn-dark{background:var(--ink);color:#fff}
-  .btn-dark:hover{background:var(--ink-3);transform:translateY(-2px)}
-  .nav-cta{display:flex}
-  .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
-  .burger span{width:24px;height:2px;background:#fff;border-radius:2px;transition:.25s}
-
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative;background:
-      radial-gradient(1100px 600px at 82% -8%, rgba(200,154,59,.16), transparent 55%),
-      radial-gradient(900px 700px at -5% 40%, rgba(24,51,80,.6), transparent 60%),
-      linear-gradient(160deg,#0B1B2B 0%,#0C2138 55%,#0A1826 100%);
-    color:#fff;padding:150px 0 96px;overflow:hidden;
-  }
-  .hero::after{
-    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
-    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-    background-size:56px 56px;mask-image:radial-gradient(900px 600px at 30% 30%,#000,transparent 75%);
-  }
-  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
-  .hero h1{font-size:clamp(2.3rem,5vw,3.65rem);font-weight:700;letter-spacing:-.02em;margin:22px 0 20px}
-  .hero h1 .hl{color:var(--brass-lt)}
-  .hero p.lead{font-size:1.12rem;color:var(--steel-lt);max-width:34rem;margin-bottom:32px}
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
-  .hero-stats{display:flex;gap:30px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:24px}
-  .hero-stat .k{font-family:"Space Grotesk";font-size:1.35rem;font-weight:700;color:#fff}
-  .hero-stat .l{font-family:"IBM Plex Mono";font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-top:2px}
-
-  /* ---------- Docket signature card ---------- */
-  .docket{
-    position:relative;background:linear-gradient(180deg,#fdfefe,#f1f4f7);color:var(--ink);
-    border-radius:16px;padding:0;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.5);
-    animation:rise .8s cubic-bezier(.2,.7,.2,1) both;
-  }
-  @keyframes rise{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
-  .docket-top{
-    display:flex;align-items:center;justify-content:space-between;
-    background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px 16px 0 0;
-  }
-  .docket-top .t{font-family:"IBM Plex Mono";font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel-lt)}
-  .docket-top .no{font-family:"IBM Plex Mono";font-size:.7rem;color:var(--brass-lt);font-weight:500}
-  .docket-body{padding:22px 24px 26px}
-  .drow{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:.86rem}
-  .drow:last-child{border-bottom:0}
-  .drow .lbl{font-family:"IBM Plex Mono";font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .drow .val{font-weight:600;text-align:right}
-  .drow .val.mono{font-family:"IBM Plex Mono";font-weight:500;letter-spacing:-.01em}
-  .badge-ok{display:inline-flex;align-items:center;gap:6px;color:var(--ok);font-weight:600}
-  .badge-ok::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(46,139,87,.18)}
-  .stamp{
-    position:absolute;right:-14px;bottom:-14px;width:118px;height:118px;border-radius:50%;
-    background:radial-gradient(circle at 35% 30%,var(--brass-lt),var(--brass) 55%,var(--brass-deep));
-    color:#241905;display:flex;align-items:center;justify-content:center;text-align:center;
-    box-shadow:0 16px 30px -12px rgba(166,124,36,.7);transform:rotate(-12deg);border:2px solid rgba(255,255,255,.4);
-    animation:stampin 1s .5s cubic-bezier(.2,1.2,.3,1) both;
-  }
-  @keyframes stampin{0%{opacity:0;transform:rotate(-12deg) scale(1.5)}60%{opacity:1}100%{opacity:1;transform:rotate(-12deg) scale(1)}}
-  .stamp .in{border:1.5px solid rgba(36,25,5,.5);border-radius:50%;width:98px;height:98px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px}
-  .stamp .in b{font-family:"Space Grotesk";font-size:.66rem;font-weight:700;letter-spacing:.04em;line-height:1.15}
-  .stamp .in span{font-family:"IBM Plex Mono";font-size:.5rem;letter-spacing:.1em;margin-top:3px}
-
-  /* ---------- Credential strip ---------- */
-  .strip{background:var(--ink-2);border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07)}
-  .strip-inner{max-width:var(--maxw);margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 30px;justify-content:center}
-  .strip-item{display:flex;align-items:center;gap:9px;color:var(--steel-lt);font-family:"IBM Plex Mono";font-size:.74rem;letter-spacing:.06em}
-  .strip-item svg{flex:none;color:var(--brass-lt)}
-  .strip-sep{width:1px;height:16px;background:rgba(255,255,255,.14)}
-
-  /* ---------- Section base ---------- */
-  section{padding:96px 0}
-  .sec-head{max-width:640px;margin-bottom:52px}
-  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
-  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin:16px 0 14px}
-  .sec-head p{color:var(--muted);font-size:1.05rem}
-
-  /* ---------- About ---------- */
-  .about{background:var(--paper)}
-  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-  .about-grid p{color:var(--muted);margin-bottom:18px;font-size:1.02rem}
-  .about-grid p strong{color:var(--text)}
-  .fact-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:8px 24px;box-shadow:var(--shadow-sm)}
-  .fact-row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-  .fact-row:last-child{border-bottom:0}
-  .fact-row .fl{font-family:"IBM Plex Mono";font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);align-self:center}
-  .fact-row .fv{font-weight:600;text-align:right}
-
-  /* ---------- Categories ---------- */
-  .cats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .cat{
-    background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;position:relative;overflow:hidden;
-    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
-  }
-  .cat::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--brass),var(--brass-lt));transition:width .35s ease}
-  .cat:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
-  .cat:hover::before{width:100%}
-  .cat .ico{width:52px;height:52px;border-radius:12px;background:var(--ink);color:var(--brass-lt);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-  .cat h3{font-size:1.22rem;font-weight:600;margin-bottom:8px}
-  .cat p{color:var(--muted);font-size:.92rem;margin-bottom:14px}
-  .cat ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
-  .cat li{font-family:"IBM Plex Mono";font-size:.68rem;letter-spacing:.02em;color:var(--ink-3);background:var(--paper-2);padding:5px 10px;border-radius:6px}
-  .cat .num{position:absolute;top:22px;right:24px;font-family:"IBM Plex Mono";font-size:.7rem;color:var(--muted-dk);letter-spacing:.1em}
-
-  /* ---------- Why / procurement ---------- */
-  .why{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-  .why::before{content:"";position:absolute;inset:0;opacity:.4;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(700px 500px at 80% 10%,#000,transparent 70%)}
-  .why .wrap{position:relative;z-index:2}
-  .why .sec-head h2{color:#fff}
-  .why .sec-head p{color:var(--steel-lt)}
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .feat{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:var(--r);padding:26px;transition:.25s}
-  .feat:hover{background:rgba(255,255,255,.06);border-color:rgba(200,154,59,.4);transform:translateY(-4px)}
-  .feat .fi{width:44px;height:44px;border-radius:10px;background:rgba(200,154,59,.14);color:var(--brass-lt);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-  .feat h3{font-size:1.08rem;font-weight:600;margin-bottom:7px;color:#fff}
-  .feat p{color:var(--steel-lt);font-size:.9rem}
-
-  /* ---------- Process ---------- */
-  .proc{background:var(--paper)}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
-  .step{position:relative;padding-top:20px}
-  .step .st-no{font-family:"IBM Plex Mono";font-size:.78rem;color:var(--brass-deep);letter-spacing:.14em;font-weight:600}
-  .step .st-line{height:2px;background:var(--line);margin:14px 0 18px;position:relative}
-  .step .st-line::before{content:"";position:absolute;left:0;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--brass)}
-  .step h3{font-size:1.12rem;font-weight:600;margin-bottom:8px}
-  .step p{color:var(--muted);font-size:.9rem}
-
-  /* ---------- Contact ---------- */
-  .contact{background:var(--white)}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-  .cinfo h2{font-size:clamp(1.9rem,3.4vw,2.5rem);font-weight:700;margin:16px 0 16px}
-  .cinfo>p{color:var(--muted);margin-bottom:28px;max-width:30rem}
-  .cline{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
-  .cline .ci{width:44px;height:44px;flex:none;border-radius:11px;background:var(--paper-2);color:var(--ink);display:flex;align-items:center;justify-content:center}
-  .cline .ct .k{font-family:"IBM Plex Mono";font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .cline .ct .v{font-weight:600;margin-top:2px}
-  .cline .ct .v a:hover{color:var(--brass-deep)}
-  .form-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:var(--shadow-sm)}
-  .form-card h3{font-size:1.2rem;font-weight:600;margin-bottom:6px}
-  .form-card .sub{color:var(--muted);font-size:.9rem;margin-bottom:22px}
-  .fg{margin-bottom:16px}
-  .fg label{display:block;font-family:"IBM Plex Mono";font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
-  .fg input,.fg select,.fg textarea{
-    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--white);
-    font-family:"IBM Plex Sans";font-size:.94rem;color:var(--text);transition:.18s;
-  }
-  .fg input:focus,.fg select:focus,.fg textarea:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(200,154,59,.15)}
-  .fg textarea{resize:vertical;min-height:96px}
-  .fg-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .form-card .btn-gold{width:100%;justify-content:center;margin-top:6px}
-  .form-note{font-size:.76rem;color:var(--muted);margin-top:12px;text-align:center}
-
-  /* ---------- Footer ---------- */
-  footer{background:var(--ink);color:var(--steel-lt);padding:60px 0 26px}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
-  .foot-brand .brand{margin-bottom:16px}
-  .foot-brand p{font-size:.88rem;color:var(--steel);max-width:22rem}
-  .foot-col h4{font-family:"IBM Plex Mono";font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:16px}
-  .foot-col a,.foot-col p{display:block;color:var(--steel-lt);font-size:.9rem;padding:5px 0;transition:.15s}
-  .foot-col a:hover{color:var(--brass-lt)}
-  .foot-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;font-family:"IBM Plex Mono";font-size:.72rem;color:var(--steel)}
-  .foot-bot a:hover{color:var(--brass-lt)}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  /* ---------- Responsive ---------- */
-  @media(max-width:960px){
-    .hero-grid{grid-template-columns:1fr;gap:44px}
-    .about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
-    .cats-grid,.why-grid{grid-template-columns:repeat(2,1fr)}
-    .steps{grid-template-columns:repeat(2,1fr);gap:28px}
-  }
-  @media(max-width:680px){
-    nav.links,.nav-cta{display:none}
-    .burger{display:flex}
-    nav.links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--ink);padding:16px 24px;gap:4px;border-bottom:1px solid rgba(255,255,255,.1)}
-    nav.links.open a{width:100%}
-    section{padding:70px 0}
-    .hero{padding:130px 0 72px}
-    .cats-grid,.why-grid,.steps{grid-template-columns:1fr}
-    .fg-2{grid-template-columns:1fr}
-    .foot-grid{grid-template-columns:1fr;gap:30px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important}
-    html{scroll-behavior:auto}
-    .reveal{opacity:1;transform:none}
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Khan &amp; Khan Suppliers &amp; Trade | General Order Supply &amp; Indenting</title>
+<meta name="description" content="Registered general order supplier and indenting agent in Islamabad, supplying government and corporate buyers across Pakistan on one purchase order.">
+<link rel="canonical" href="https://khankhansupplierstrade.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khan &amp; Khan Suppliers &amp; Trade">
+<meta property="og:locale" content="en_PK">
+<meta property="og:title" content="Khan &amp; Khan Suppliers &amp; Trade | General Order Supply &amp; Indenting">
+<meta property="og:description" content="Registered general order supplier and indenting agent in Islamabad, supplying government and corporate buyers across Pakistan on one purchase order.">
+<meta property="og:url" content="https://khankhansupplierstrade.com/">
+<meta property="og:image" content="https://khankhansupplierstrade.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khan &amp; Khan Suppliers &amp; Trade: every item supplied, every paper in order.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#EFF1F3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15202E">
+<script>(function(){var m={"#about":"company","#company":"company","#contact":"contact","#services":"services","#indenting":"indenting","#faq":"faq"};if(m[location.hash])location.replace(m[location.hash]);})();(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('kk-theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t);if(sessionStorage.getItem('kk-nav')){sessionStorage.removeItem('kk-nav');r.classList.add('routed','arriving');}}catch(e){}})();</script>
+<link rel="preload" href="assets/fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=b5a8c3b7">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://khankhansupplierstrade.com/#business","name":"Khan & Khan Suppliers & Trade (Private) Limited","alternateName":"Khan & Khan","description":"General order supplier and indenting agent in Islamabad, serving government and corporate buyers across Pakistan.","url":"https://khankhansupplierstrade.com/","logo":"https://khankhansupplierstrade.com/assets/logo-k.png","image":"https://khankhansupplierstrade.com/assets/og-image.jpg","telephone":"+92-345-5935190","email":"info@khankhansupplierstrade.com","taxID":"J243879","foundingDate":"2026-06-15","address":{"@type":"PostalAddress","streetAddress":"Office No. 8, 1st Floor, Al Jannat Plaza, Markaz G-11","addressLocality":"Islamabad","addressCountry":"PK"},"areaServed":{"@type":"Country","name":"Pakistan"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"}}</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="kw-steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F6F6"/>
+      <stop offset=".35" stop-color="#8A9088"/>
+      <stop offset=".6" stop-color="#E4E9EC"/>
+      <stop offset="1" stop-color="#6F7774"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path class="check-path" d="M4 13l5 5L20 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM5 15H4V4h11v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3.2l1.8 5-2.4 1.6a12 12 0 0 0 5.8 5.8L16 13l5 1.8V18a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3zM3.5 6.5 12 13.5l8.500-7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7.500-6.800 7.500-12.500a7.500 7.500 0 1 0-15 0C4.500 15.200 12 22 12 22z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5.500l3.500 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H10l-4.500 4v-4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.500h8M8 12h5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.500 15.500 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+</svg>
 
-<!-- NAV -->
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#top" class="brand" aria-label="Khan and Khan Suppliers and Trade home">
-      <svg class="mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-        <rect x="1" y="1" width="42" height="42" rx="10" fill="#0F273D" stroke="url(#g1)" stroke-width="1.4"/>
-        <path d="M14 11v22M14 22l11-11M14 22l12 11" stroke="url(#g2)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <defs>
-          <linearGradient id="g1" x1="0" y1="0" x2="44" y2="44"><stop stop-color="#E7C978"/><stop offset="1" stop-color="#A67C24"/></linearGradient>
-          <linearGradient id="g2" x1="14" y1="11" x2="26" y2="33"><stop stop-color="#F0E0AE"/><stop offset=".5" stop-color="#C4D0DB"/><stop offset="1" stop-color="#93A6B8"/></linearGradient>
-        </defs>
-      </svg>
-      <span class="brand-txt">
-        <span class="n">Khan <b>&amp;</b> Khan</span>
-        <span class="s">Suppliers &amp; Trade</span>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" data-head>
+  <div class="wrap site-head-row">
+    <a class="brand" href="./" aria-label="Khan &amp; Khan Suppliers &amp; Trade, home">
+      <img class="brand-mark" src="assets/logo-k.webp" alt="" width="238" height="256">
+      <span class="brand-text">
+        <span class="brand-name">Khan &amp; Khan</span>
+        <span class="brand-sub">Suppliers &amp; Trade (Pvt.) Ltd.</span>
       </span>
     </a>
-    <nav class="links" id="navlinks">
-      <a href="#about">Company</a>
-      <a href="#supply">What We Supply</a>
-      <a href="#why">Why Us</a>
-      <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
+    <nav class="nav" aria-label="Main">
+      <a href="services" data-nav="services">Services</a>
+      <a href="indenting" data-nav="indenting">Indenting</a>
+      <a href="company" data-nav="company">Company</a>
+      <a href="faq" data-nav="faq">FAQ</a>
+      <a href="contact" data-nav="contact">Contact</a>
     </nav>
-    <a href="#contact" class="btn btn-gold nav-cta">Request a Quote</a>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div class="head-actions">
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch colour theme">
+        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3M5.300 5.300l2.100 2.100M16.600 16.600l2.100 2.100M5.300 18.700l2.100-2.100M16.600 7.400l2.100-2.100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.700A8.500 8.500 0 0 1 9.300 4a8.500 8.500 0 1 0 10.700 10.700z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm head-cta" href="contact">Request a Quote</a>
+      <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
+  <span class="head-progress" aria-hidden="true"></span>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-left">
-      <span class="eyebrow on-dark">Islamabad · Government &amp; Corporate Procurement</span>
-      <h1>Your single-source <span class="hl">supply partner</span> for every tender line item.</h1>
-      <p class="lead">Khan &amp; Khan Suppliers &amp; Trade (Pvt.) Ltd. delivers general supplies, electronics, office stationery and appliances to public-sector departments and corporate buyers — registered, compliant and ready to fulfil your requisition on time.</p>
-      <div class="hero-cta">
-        <a href="#contact" class="btn btn-gold">Request a Quote
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="#supply" class="btn btn-ghost">View Supply Categories</a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><div class="k">SECP</div><div class="l">Incorporated 2026</div></div>
-        <div class="hero-stat"><div class="k">FBR / NTN</div><div class="l">Active Taxpayer</div></div>
-        <div class="hero-stat"><div class="k">4+</div><div class="l">Supply Categories</div></div>
-        <div class="hero-stat"><div class="k">Nationwide</div><div class="l">Delivery Reach</div></div>
-      </div>
-    </div>
-
-    <!-- Signature docket card -->
-    <aside class="docket" aria-label="Company registration summary">
-      <div class="docket-top">
-        <span class="t">Supplier Record</span>
-        <span class="no">CUIN&nbsp;0340707</span>
-      </div>
-      <div class="docket-body">
-        <div class="drow"><span class="lbl">Registered Entity</span><span class="val">Khan &amp; Khan Suppliers &amp; Trade (Pvt.) Ltd.</span></div>
-        <div class="drow"><span class="lbl">Incorporated</span><span class="val mono">15 Jun 2026 · SECP</span></div>
-        <div class="drow"><span class="lbl">NTN / Reg. No.</span><span class="val mono">J243879</span></div>
-        <div class="drow"><span class="lbl">Filer Status (ATL)</span><span class="val"><span class="badge-ok">Active</span></span></div>
-        <div class="drow"><span class="lbl">Structure</span><span class="val">Limited by Shares</span></div>
-        <div class="drow"><span class="lbl">Registered Office</span><span class="val">Crown Business Center, E-11/2, Islamabad</span></div>
-      </div>
-      <div class="stamp" aria-hidden="true">
-        <span class="in"><b>VERIFIED<br>SUPPLIER</b><span>SECP · FBR</span></span>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- CREDENTIAL STRIP -->
-<div class="strip">
-  <div class="strip-inner">
-    <span class="strip-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.8"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>SECP Incorporated (Companies Act 2017)</span>
-    <span class="strip-sep"></span>
-    <span class="strip-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M7 14h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>NTN J243879 · FBR Registered</span>
-    <span class="strip-sep"></span>
-    <span class="strip-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Active Taxpayer on ATL</span>
-    <span class="strip-sep"></span>
-    <span class="strip-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>Islamabad Capital Territory</span>
+<div class="menu" id="site-menu" data-menu inert>
+  <nav class="menu-nav" aria-label="Menu">
+    <a href="./" data-nav="home" class="is-current" aria-current="page" style="--i:0">Home</a>
+    <a href="services" data-nav="services" style="--i:1">Services</a>
+    <a href="indenting" data-nav="indenting" style="--i:2">Indenting</a>
+    <a href="company" data-nav="company" style="--i:3">Company</a>
+    <a href="faq" data-nav="faq" style="--i:4">FAQ</a>
+    <a href="contact" data-nav="contact" style="--i:5">Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn btn-primary" href="contact">Request a Quote <svg class="i"><use href="#i-arrow"/></svg></a>
+    <p class="menu-lines"><a href="tel:+923455935190">0345 5935190</a> · <a href="tel:+923316669818">0331 6669818</a><br><a href="mailto:info@khankhansupplierstrade.com">info@khankhansupplierstrade.com</a></p>
   </div>
 </div>
 
-<!-- ABOUT -->
-<section class="about" id="about">
-  <div class="wrap about-grid">
-    <div class="reveal">
-      <span class="eyebrow">The Company</span>
-      <h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin:16px 0 20px">A trading house built for procurement that has to be right the first time.</h2>
-      <p>Khan &amp; Khan Suppliers &amp; Trade (Private) Limited is a general order supplier and trading company based in Islamabad, incorporated under the Companies Act, 2017. We consolidate a wide range of goods under one compliant vendor so procurement teams can raise a single purchase order instead of chasing many.</p>
-      <p>Our mandate under our Memorandum of Association covers the <strong>sale, purchase, import, export and general supply</strong> of legally permissible goods. In practice, that means we source, quote and deliver against government and corporate tenders across four core categories — with clean documentation at every step.</p>
-      <p>Because we are a registered limited company and an active filer, we can be onboarded as a vendor and paid through standard institutional channels without friction.</p>
-    </div>
-    <div class="reveal">
-      <div class="fact-card">
-        <div class="fact-row"><span class="fl">Legal Name</span><span class="fv">Khan &amp; Khan Suppliers &amp; Trade (Pvt.) Ltd.</span></div>
-        <div class="fact-row"><span class="fl">CUIN</span><span class="fv mono">0340707</span></div>
-        <div class="fact-row"><span class="fl">NTN</span><span class="fv mono">J243879</span></div>
-        <div class="fact-row"><span class="fl">Incorporated</span><span class="fv">15 June 2026</span></div>
-        <div class="fact-row"><span class="fl">Type</span><span class="fv">Private Ltd · Limited by Shares</span></div>
-        <div class="fact-row"><span class="fl">Directors</span><span class="fv">Muhammad Arslan Gohar<br>Ikram Ud Din Khan</span></div>
-        <div class="fact-row"><span class="fl">Tax Office</span><span class="fv">CTO Islamabad</span></div>
+<div class="shutter" data-shutter aria-hidden="true"><div class="shutter-plate" data-shutter-plate></div></div>
+
+<main id="main" tabindex="-1">
+
+<section class="view is-active" data-view="home" aria-labelledby="h-home">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow enter" style="--i:0">General order supply &amp; indenting · Islamabad, Pakistan</p>
+        <h1 class="display" id="h-home">
+          <span class="ln"><span style="--i:1">Every item</span></span>
+          <span class="ln"><span style="--i:2">supplied.</span></span>
+          <span class="ln"><span class="steel-text" style="--i:3">Every paper</span></span>
+          <span class="ln"><span class="steel-text" style="--i:4">in order.</span></span>
+        </h1>
+        <p class="lede enter" style="--i:6">Khan &amp; Khan supplies government departments and corporate buyers across Pakistan, from a single line item to a full tender schedule. We also connect Pakistani buyers with overseas manufacturers through indenting.</p>
+        <div class="actions enter" style="--i:7">
+          <a class="btn btn-primary" href="contact">Request a Quote <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="services">See what we supply</a>
+        </div>
       </div>
+
+      <div class="hero-k" data-parallax-scope>
+        <div class="kw" data-kw>
+          <a class="kw-part kw-l" href="services" aria-label="General order supply: see the supply schedule">
+            <span class="kw-clip"><span class="kw-pan"><img src="images/warehouse-aisle-800.webp" srcset="images/warehouse-aisle-800.webp 800w, images/warehouse-aisle.webp 1400w" sizes="(max-width:959px) 100vw, 68vw" alt="" width="1400" height="927" fetchpriority="high"></span></span>
+            <svg class="kw-edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="17.555,0 18.495,42.857 36.991,27.714 46.395,27.714 18.809,53.143 18.809,63.143 28.527,55.429 38.245,65.143 0,100 0,16.286"/></svg>
+            <span class="kw-tag">General order supply <svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="kw-part kw-r" href="indenting" aria-label="Indenting: see how it works">
+            <span class="kw-clip"><span class="kw-pan"><img src="images/port-bluehour-800.webp" srcset="images/port-bluehour-800.webp 800w, images/port-bluehour.webp 1600w" sizes="(max-width:959px) 100vw, 68vw" alt="" width="2000" height="1333" fetchpriority="high"></span></span>
+            <svg class="kw-edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="74.608,12.857 95.298,12.857 55.799,50.857 99.687,92.857 78.683,92.857 33.542,50.857"/></svg>
+            <span class="kw-tag">Indenting <svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <dl class="record enter" style="--i:8">
+        <div><dt>SECP company no.</dt><dd>CUIN 0340707</dd></div>
+        <div><dt>FBR tax no.</dt><dd>NTN J243879</dd></div>
+        <div><dt>FBR filer status</dt><dd>ATL Active</dd></div>
+        <div><dt>Office</dt><dd>Markaz G-11</dd></div>
+      </dl>
     </div>
   </div>
-</section>
 
-<!-- SUPPLY CATEGORIES -->
-<section id="supply">
-  <div class="wrap">
-    <div class="sec-head center reveal">
-      <span class="eyebrow" style="justify-content:center">What We Supply</span>
-      <h2>Four categories. One accountable vendor.</h2>
-      <p>From boardroom electronics to the stationery cupboard, we quote and deliver against your specification and quantity.</p>
-    </div>
-    <div class="cats-grid">
-      <div class="cat reveal">
-        <span class="num">01</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 7l9-4 9 4-9 4-9-4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 7v10l9 4 9-4V7M12 11v10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <h3>General Supplies</h3>
-        <p>Consumables, cleaning and janitorial, packaging, safety items and everyday operational goods — bundled and delivered on schedule.</p>
-        <ul><li>Janitorial</li><li>Packaging</li><li>Safety Gear</li><li>Consumables</li></ul>
-      </div>
-      <div class="cat reveal">
-        <span class="num">02</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>Electronics &amp; IT</h3>
-        <p>Computers, laptops, printers, networking, UPS and peripherals — specified to your tender requirements and warranty-backed.</p>
-        <ul><li>Laptops &amp; PCs</li><li>Printers</li><li>Networking</li><li>UPS</li></ul>
-      </div>
-      <div class="cat reveal">
-        <span class="num">03</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 20l7-14 3 1.5L15 21l-4 1 1-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="2" y="4" width="8" height="11" rx="1" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>Office Stationery</h3>
-        <p>Paper, files, writing instruments, printing consumables and desk supplies — recurring stock kept flowing without gaps.</p>
-        <ul><li>Paper</li><li>Toner &amp; Ink</li><li>Files</li><li>Desk Supplies</li></ul>
-      </div>
-      <div class="cat reveal">
-        <span class="num">04</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v18M11 7h5M11 11h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>Appliances</h3>
-        <p>Office and facility appliances — air conditioning, water dispensers, kitchen and utility equipment sourced from trusted brands.</p>
-        <ul><li>ACs</li><li>Dispensers</li><li>Kitchen</li><li>Utility</li></ul>
-      </div>
-      <div class="cat reveal">
-        <span class="num">05</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 21V8l7-5 7 5v13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 21h18M9 21v-6h4v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 12h4v9h-4" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>Furniture &amp; Fixtures</h3>
-        <p>Office furniture, seating, workstations and fixtures — coordinated with your fit-out timeline and delivered assembled.</p>
-        <ul><li>Seating</li><li>Workstations</li><li>Storage</li><li>Fixtures</li></ul>
-      </div>
-      <div class="cat reveal">
-        <span class="num">06</span>
-        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 10V8a2 2 0 00-2-2h-5l-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2h6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 18h6M19 15v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>Custom Requisitions</h3>
-        <p>Have a mixed tender or a line item outside these lists? Send us the BoQ — we source, quote and supply against your exact spec.</p>
-        <ul><li>Bulk Orders</li><li>Mixed Lots</li><li>Spec Sourcing</li></ul>
-      </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <ul>
+        <li>A4 paper</li><li>Toner &amp; ink</li><li>Laptops</li><li>Printers</li><li>Cat6 cabling</li><li>UPS units</li><li>Split ACs</li><li>Water dispensers</li><li>Workstations</li><li>Executive chairs</li><li>Filing cabinets</li><li>Safety helmets</li><li>Hi-vis vests</li><li>Janitorial stock</li><li>Packaging</li>
+      </ul>
+      <ul>
+        <li>A4 paper</li><li>Toner &amp; ink</li><li>Laptops</li><li>Printers</li><li>Cat6 cabling</li><li>UPS units</li><li>Split ACs</li><li>Water dispensers</li><li>Workstations</li><li>Executive chairs</li><li>Filing cabinets</li><li>Safety helmets</li><li>Hi-vis vests</li><li>Janitorial stock</li><li>Packaging</li>
+      </ul>
     </div>
   </div>
-</section>
 
-<!-- WHY / PROCUREMENT-READY -->
-<section class="why" id="why">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow on-dark">Why Buyers Choose Us</span>
-      <h2>Built to pass procurement due-diligence.</h2>
-      <p>Everything a tender evaluation committee looks for in a vendor — verifiable and in order.</p>
-    </div>
-    <div class="why-grid">
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.8"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Registered &amp; Compliant</h3>
-        <p>An SECP-incorporated private limited company with a valid NTN and active filer status — ready for vendor onboarding.</p>
+  <section class="sec" aria-labelledby="h-ways">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="h-ways" data-reveal>Two ways to buy through us</h2>
+        <p class="sec-sub" data-reveal>Some goods are best bought locally. Others are best imported direct from the manufacturer. We handle both, and we'll tell you which suits your requirement.</p>
       </div>
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M7 9h10M7 13h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>Clean Documentation</h3>
-        <p>Formal quotations, invoices, delivery challans and tax documentation issued for every order, ready for audit.</p>
-      </div>
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <h3>Single-Source Convenience</h3>
-        <p>Consolidate multiple line items under one vendor and one purchase order — less paperwork, fewer follow-ups.</p>
-      </div>
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="1" y="6" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M15 9h4l4 4v3h-8V9z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6" cy="18" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18" r="2" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>On-Time Fulfilment</h3>
-        <p>We commit to delivery windows in writing and coordinate logistics nationwide so your schedule holds.</p>
-      </div>
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>Competitive Pricing</h3>
-        <p>Direct sourcing relationships let us quote sharp, transparent rates without hidden mark-ups.</p>
-      </div>
-      <div class="feat reveal">
-        <div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Quality Assurance</h3>
-        <p>Goods supplied to specification with brand-authentic warranties — inspected before dispatch.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="proc" id="process">
-  <div class="wrap">
-    <div class="sec-head center reveal">
-      <span class="eyebrow" style="justify-content:center">How We Work</span>
-      <h2>From enquiry to delivery, on the record.</h2>
-      <p>A simple, transparent path that keeps procurement teams informed at every stage.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="st-no">STEP 01</div><div class="st-line"></div>
-        <h3>Enquiry &amp; BoQ</h3>
-        <p>Send your tender document, bill of quantities or item list. We review scope, specs and quantities.</p>
-      </div>
-      <div class="step reveal">
-        <div class="st-no">STEP 02</div><div class="st-line"></div>
-        <h3>Formal Quotation</h3>
-        <p>You receive an itemised, competitively priced quotation with lead times — on company letterhead.</p>
-      </div>
-      <div class="step reveal">
-        <div class="st-no">STEP 03</div><div class="st-line"></div>
-        <h3>Supply &amp; Delivery</h3>
-        <p>On confirmation we source, inspect and deliver against agreed timelines with a signed delivery challan.</p>
-      </div>
-      <div class="step reveal">
-        <div class="st-no">STEP 04</div><div class="st-line"></div>
-        <h3>Documentation &amp; Support</h3>
-        <p>Invoices, tax documents and warranties are handed over, with after-sales support on record.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap contact-grid">
-    <div class="cinfo reveal">
-      <span class="eyebrow">Request a Quote</span>
-      <h2>Have a tender or supply requirement?</h2>
-      <p>Share your item list and we'll respond with a formal quotation. Reach us directly, or use the form and it will open in your email app ready to send.</p>
-
-      <div class="cline">
-        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.4 2.1L8 9.6a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <div class="ct"><div class="k">Phone</div><div class="v"><a href="tel:+923455935190">0345 5935190</a> &nbsp;·&nbsp; <a href="tel:+923316669818">0331 6669818</a></div></div>
-      </div>
-      <div class="cline">
-        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <div class="ct"><div class="k">Email</div><div class="v"><a href="mailto:info@khankhansupplierstrade.com">info@khankhansupplierstrade.com</a></div></div>
-      </div>
-      <div class="cline">
-        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <div class="ct"><div class="k">Registered Office</div><div class="v">Office No. 309, 3rd Floor, Crown Business Center,<br>Sector E-11/2, Islamabad, Pakistan</div></div>
-      </div>
-      <div class="cline">
-        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <div class="ct"><div class="k">Hours</div><div class="v">Mon–Sat · 9:00 AM – 6:00 PM (PKT)</div></div>
-      </div>
-    </div>
-
-    <div class="form-card reveal">
-      <h3>Send an enquiry</h3>
-      <p class="sub">Fields marked below help us quote faster.</p>
-      <div class="fg-2">
-        <div class="fg"><label for="fname">Your Name</label><input id="fname" type="text" placeholder="Full name"></div>
-        <div class="fg"><label for="forg">Organisation</label><input id="forg" type="text" placeholder="Department / company"></div>
-      </div>
-      <div class="fg-2">
-        <div class="fg"><label for="femail">Email</label><input id="femail" type="email" placeholder="you@example.com"></div>
-        <div class="fg"><label for="fphone">Phone</label><input id="fphone" type="tel" placeholder="03xx xxxxxxx"></div>
-      </div>
-      <div class="fg">
-        <label for="fcat">Category</label>
-        <select id="fcat">
-          <option>General Supplies</option>
-          <option>Electronics &amp; IT</option>
-          <option>Office Stationery</option>
-          <option>Appliances</option>
-          <option>Furniture &amp; Fixtures</option>
-          <option>Mixed / Tender BoQ</option>
-        </select>
-      </div>
-      <div class="fg"><label for="fmsg">Requirement details</label><textarea id="fmsg" placeholder="Describe the items, quantities and any deadline…"></textarea></div>
-      <button class="btn btn-gold" id="sendBtn" type="button">Send Enquiry
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-      </button>
-      <p class="form-note">Opens your email app addressed to info@khankhansupplierstrade.com</p>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a href="#top" class="brand">
-          <svg class="mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-            <rect x="1" y="1" width="42" height="42" rx="10" fill="#0F273D" stroke="url(#gf1)" stroke-width="1.4"/>
-            <path d="M14 11v22M14 22l11-11M14 22l12 11" stroke="url(#gf2)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <defs>
-              <linearGradient id="gf1" x1="0" y1="0" x2="44" y2="44"><stop stop-color="#E7C978"/><stop offset="1" stop-color="#A67C24"/></linearGradient>
-              <linearGradient id="gf2" x1="14" y1="11" x2="26" y2="33"><stop stop-color="#F0E0AE"/><stop offset=".5" stop-color="#C4D0DB"/><stop offset="1" stop-color="#93A6B8"/></linearGradient>
-            </defs>
-          </svg>
-          <span class="brand-txt"><span class="n">Khan <b>&amp;</b> Khan</span><span class="s">Suppliers &amp; Trade</span></span>
+      <div class="ways" data-reveal>
+        <a class="way" href="services">
+          <span class="way-img"><img src="images/racks-blue-800.webp" srcset="images/racks-blue-800.webp 800w, images/racks-blue.webp 1390w" sizes="(max-width:859px) 100vw, 75vw" alt="Blue pallet racking in a large warehouse" width="1390" height="1700" loading="lazy" decoding="async"></span>
+          <span class="way-body">
+            <span class="way-kicker">Goods delivered to your door</span>
+            <span class="way-title">General order supply</span>
+            <span class="way-text">You issue one purchase order. We source the goods, deliver them and invoice you in rupees.</span>
+            <span class="way-points">
+              <span>Mixed line items on one quotation</span>
+              <span>Signed delivery challan with every delivery</span>
+              <span>Delivery across Pakistan</span>
+            </span>
+            <span class="way-link">See the supply schedule <svg class="i"><use href="#i-arrow"/></svg></span>
+          </span>
         </a>
-        <p>A registered general order supplier and trading company serving government and corporate procurement across Pakistan from Islamabad.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Explore</h4>
-        <a href="#about">Company</a>
-        <a href="#supply">What We Supply</a>
-        <a href="#why">Why Us</a>
-        <a href="#process">Process</a>
-        <a href="#contact">Request a Quote</a>
-      </div>
-      <div class="foot-col">
-        <h4>Contact</h4>
-        <a href="tel:+923455935190">0345 5935190</a>
-        <a href="tel:+923316669818">0331 6669818</a>
-        <a href="mailto:info@khankhansupplierstrade.com">info@khankhansupplierstrade.com</a>
-        <p>Office No. 309, 3rd Floor,<br>Crown Business Center, E-11/2, Islamabad</p>
+        <a class="way" href="indenting">
+          <span class="way-img"><img src="images/port-night-800.webp" srcset="images/port-night-800.webp 800w, images/port-night.webp 1600w" sizes="(max-width:859px) 100vw, 75vw" alt="Container ship alongside blue-lit cranes at a terminal at night" width="2000" height="1333" loading="lazy" decoding="async"></span>
+          <span class="way-body">
+            <span class="way-kicker">Direct from the manufacturer</span>
+            <span class="way-title">Indenting</span>
+            <span class="way-text">You buy direct from the overseas manufacturer. We handle the sourcing, the offer and the follow-up here in Pakistan.</span>
+            <span class="way-points">
+              <span>Manufacturer's own proforma invoice</span>
+              <span>You pay through your bank, usually by LC</span>
+              <span>A local contact from order to arrival</span>
+            </span>
+            <span class="way-link">How indenting works <svg class="i"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
       </div>
     </div>
-    <div class="foot-bot">
-      <span>© <span id="yr"></span> Khan &amp; Khan Suppliers &amp; Trade (Pvt.) Ltd. · CUIN 0340707 · NTN J243879</span>
-      <span>Incorporated under the Companies Act, 2017</span>
+  </section>
+
+  <section class="sec sec--alt" id="supply" aria-labelledby="h-sched">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="h-sched" data-reveal>The supply schedule</h2>
+        <p class="sec-sub" data-reveal>Put everything on one list. We quote it line by line, against your specification and quantity.</p>
+      </div>
+      <div class="sched" data-sched>
+        <div class="sched-visual" aria-hidden="true">
+          <div class="sched-stack plate">
+            <img class="is-on" data-sched-img="supplies" src="images/helmets-800.webp" srcset="images/helmets-800.webp 800w, images/helmets.webp 1400w" sizes="68vw" alt="" width="1400" height="933" loading="lazy" decoding="async">
+            <img data-sched-img="it" src="images/cables-800.webp" srcset="images/cables-800.webp 800w, images/cables.webp 1400w" sizes="68vw" alt="" width="1400" height="933" loading="lazy" decoding="async">
+            <img data-sched-img="stationery" src="images/stationery-800.webp" srcset="images/stationery-800.webp 800w, images/stationery.webp 1400w" sizes="68vw" alt="" width="1400" height="936" loading="lazy" decoding="async">
+            <img data-sched-img="appliances" src="images/ac-units-800.webp" srcset="images/ac-units-800.webp 800w, images/ac-units.webp 1400w" sizes="68vw" alt="" width="1400" height="788" loading="lazy" decoding="async">
+            <img data-sched-img="furniture" src="images/chair-800.webp" srcset="images/chair-800.webp 800w, images/chair.webp 1400w" sizes="68vw" alt="" width="1400" height="1009" loading="lazy" decoding="async">
+            <img data-sched-img="custom" src="images/boxes-800.webp" srcset="images/boxes-800.webp 800w, images/boxes.webp 1400w" sizes="68vw" alt="" width="1400" height="788" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="sched-list">
+          <div class="sched-head" aria-hidden="true"><span>Item</span><span>Category and typical line items</span></div>
+          <a class="sched-row is-on" href="services#supplies" data-sched-row="supplies">
+            <span class="sched-no">A</span>
+            <img class="sched-thumb" src="images/helmets-320.webp" alt="" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">General Supplies</span><span class="sched-items">Janitorial stock, packaging, safety gear, daily consumables</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="sched-row" href="services#it" data-sched-row="it">
+            <span class="sched-no">B</span>
+            <img class="sched-thumb" src="images/cables-320.webp" alt="" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">Electronics &amp; IT</span><span class="sched-items">Laptops, desktops, printers, networking, UPS</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="sched-row" href="services#stationery" data-sched-row="stationery">
+            <span class="sched-no">C</span>
+            <img class="sched-thumb" src="images/stationery-320.webp" alt="" width="1400" height="936" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">Office Stationery</span><span class="sched-items">Paper, toner and ink, files, writing and desk supplies</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="sched-row" href="services#appliances" data-sched-row="appliances">
+            <span class="sched-no">D</span>
+            <img class="sched-thumb" src="images/ac-units-320.webp" alt="" width="1400" height="788" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">Appliances</span><span class="sched-items">Air conditioners, water dispensers, kitchen and utility equipment</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="sched-row" href="services#furniture" data-sched-row="furniture">
+            <span class="sched-no">E</span>
+            <img class="sched-thumb" src="images/chair-320.webp" alt="" width="1400" height="1009" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">Furniture &amp; Fixtures</span><span class="sched-items">Seating, workstations, storage, fixtures</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="sched-row" href="services#custom" data-sched-row="custom">
+            <span class="sched-no">F</span>
+            <img class="sched-thumb" src="images/boxes-320.webp" alt="" width="1400" height="788" loading="lazy" decoding="async">
+            <span class="sched-main"><span class="sched-name">Custom Requisitions</span><span class="sched-items">Mixed lots and anything outside this list, sourced to your spec</span></span>
+            <svg class="i sched-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="why" aria-labelledby="h-ask">
+    <div class="wrap ask-grid">
+      <div class="ask-side">
+        <h2 class="h2" id="h-ask" data-reveal>Ready for the evaluation committee</h2>
+        <p class="sec-sub" data-reveal>Procurement has to stand up to review long after the goods arrive. Every order is documented so that it does.</p>
+        <figure class="photo plate ask-photo" data-reveal>
+          <img src="images/documents-800.webp" srcset="images/documents-800.webp 800w, images/documents.webp 1400w" sizes="(max-width:899px) 100vw, 58vw" alt="Hands signing a fan of printed documents on a dark table" width="1400" height="933" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="ask">
+        <div class="ask-head" aria-hidden="true"><span>The committee asks</span><span>We hand over</span></div>
+        <ul>
+          <li class="ask-row" data-reveal><p class="ask-q">Is this a registered company?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>SECP-incorporated private limited company. CUIN 0340707.</span></p></li>
+          <li class="ask-row" data-reveal><p class="ask-q">Is the vendor tax compliant?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>NTN J243879, active on FBR's Active Taxpayers List.</span></p></li>
+          <li class="ask-row" data-reveal><p class="ask-q">Is the price itemised?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>Line-by-line quotation on company letterhead, with lead times.</span></p></li>
+          <li class="ask-row" data-reveal><p class="ask-q">Was it delivered as specified?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>Goods checked before dispatch and received on a signed delivery challan.</span></p></li>
+          <li class="ask-row" data-reveal><p class="ask-q">Will the file pass audit?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>Invoice and tax documents issued for every order.</span></p></li>
+          <li class="ask-row" data-reveal><p class="ask-q">Who stands behind the goods?</p><p class="ask-a"><svg class="i"><use href="#i-check"/></svg><span>Manufacturer warranty handed over, with us as your point of contact.</span></p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="process" aria-labelledby="h-steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="h-steps" data-reveal>From your list to a closed file</h2>
+        <p class="sec-sub" data-reveal>Four steps, each one on the record.</p>
+      </div>
+      <ol class="steps" data-steps>
+        <li class="step" data-reveal><span class="step-no" aria-hidden="true">1</span><h3 class="h3">Send the requirement</h3><p>A tender document, a BoQ or a plain item list. We check scope, specifications and quantities.</p></li>
+        <li class="step" data-reveal style="--d:1"><span class="step-no" aria-hidden="true">2</span><h3 class="h3">Receive a quotation</h3><p>Itemised line by line on company letterhead, with lead times you can plan around.</p></li>
+        <li class="step" data-reveal style="--d:2"><span class="step-no" aria-hidden="true">3</span><h3 class="h3">We source and deliver</h3><p>Against your purchase order. Goods are checked before dispatch and received on a signed challan.</p></li>
+        <li class="step" data-reveal style="--d:3"><span class="step-no" aria-hidden="true">4</span><h3 class="h3">Close the file</h3><p>Invoice, tax documents and warranty papers handed over, with after-sales support on record.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-qs">
+    <div class="wrap qs-grid">
+      <div class="qs-side">
+        <h2 class="h2" id="h-qs" data-reveal>Questions buyers ask first</h2>
+        <a class="link-arrow" href="faq" data-reveal>All questions <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="acc" data-acc data-reveal>
+        <div class="acc-item is-open">
+          <h3 class="acc-q"><button type="button" id="hq1-b" aria-expanded="true" aria-controls="hq1"><span>What does a general order supplier do?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="hq1" role="region" aria-labelledby="hq1-b"><div class="acc-inner"><p>We buy, consolidate and deliver goods against one purchase order. You deal with one registered vendor instead of many shops, and you get one complete set of paperwork.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-q"><button type="button" id="hq2-b" aria-expanded="false" aria-controls="hq2"><span>Can you quote for a mixed list?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="hq2" role="region" aria-labelledby="hq2-b"><div class="acc-inner"><p>Yes, and most lists are mixed. Toner, chairs and a split AC can sit on the same quotation and the same purchase order.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-q"><button type="button" id="hq3-b" aria-expanded="false" aria-controls="hq3"><span>Which documents do you provide for vendor registration?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="hq3" role="region" aria-labelledby="hq3-b"><div class="acc-inner"><p>Our SECP incorporation details (CUIN 0340707), NTN J243879 and active taxpayer status. If your form asks for anything further, send it to us and we'll answer it directly.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-q"><button type="button" id="hq4-b" aria-expanded="false" aria-controls="hq4"><span>What is the difference between a general order and an indent?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="hq4" role="region" aria-labelledby="hq4-b"><div class="acc-inner"><p>On a general order you buy from us and pay us in rupees. On an indent you buy from the overseas manufacturer and pay them through your bank, while we act as the local agent.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 class="acc-q"><button type="button" id="hq5-b" aria-expanded="false" aria-controls="hq5"><span>Do you deliver outside Islamabad?</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="hq5" role="region" aria-labelledby="hq5-b"><div class="acc-inner"><p>Yes. We coordinate delivery across Pakistan and put the delivery window in writing on the quotation.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+<section class="cta" data-cta aria-labelledby="h-cta">
+  <div class="cta-img"><img src="images/warehouse-diagonal-800.webp" srcset="images/warehouse-diagonal-800.webp 800w, images/warehouse-diagonal.webp 1600w" sizes="100vw" alt="" width="2000" height="1331" loading="lazy" decoding="async"></div>
+  <div class="wrap cta-body">
+    <h2 class="cta-title" id="h-cta" data-reveal>Send us<br>your list.</h2>
+    <div class="cta-side" data-reveal>
+      <p>A BoQ, a tender document or a plain list of items is enough. We'll reply with an itemised quotation on company letterhead.</p>
+      <div class="actions">
+        <a class="btn btn-steel" href="contact">Request a Quote <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-ghost--photo" href="https://wa.me/923455935190" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#i-chat"/></svg> WhatsApp us</a>
+      </div>
+      <p class="cta-lines">Or call <strong><a href="tel:+923455935190">0345 5935190</a></strong> or <strong><a href="tel:+923316669818">0331 6669818</a></strong></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-steel">
+    <div class="wrap foot-steel-grid">
+      <div class="foot-contact"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><p><a href="tel:+923455935190">0345 5935190</a><br><a href="tel:+923316669818">0331 6669818</a></p></div>
+      <div class="foot-contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><p class="foot-mail"><a href="mailto:info@khankhansupplierstrade.com">info@khankhansupplierstrade.com</a></p></div>
+      <div class="foot-contact"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><p>Office No. 8, 1st Floor, Al Jannat Plaza<br>Markaz G-11, Islamabad, Pakistan</p></div>
+    </div>
+  </div>
+  <div class="foot-navy">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo-k.webp" alt="" width="238" height="256" loading="lazy">
+        <p><strong>Khan &amp; Khan Suppliers &amp; Trade (Private) Limited</strong><br>General order supply and indenting for government and corporate buyers across Pakistan.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="./">Home</a>
+        <a href="services">Services</a>
+        <a href="indenting">Indenting</a>
+        <a href="company">Company</a>
+        <a href="faq">FAQ</a>
+        <a href="contact">Contact</a>
+      </nav>
+      <dl class="foot-reg">
+        <div><dt>CUIN</dt><dd>0340707</dd></div>
+        <div><dt>NTN</dt><dd>J243879</dd></div>
+        <div><dt>Hours</dt><dd>Mon to Sat, 9 AM to 6 PM</dd></div>
+      </dl>
+    </div>
+    <div class="wrap">
+      <p class="foot-word" aria-hidden="true">Khan &amp; Khan</p>
+      <div class="foot-base">
+        <p>© 2026 Khan &amp; Khan Suppliers &amp; Trade (Private) Limited. Incorporated under the Companies Act, 2017.</p>
+        <a class="credits-link" href="company#credits">Photo credits</a>
+      </div>
     </div>
   </div>
 </footer>
 
-<script>
-  // year
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // nav scroll state
-  const nav = document.getElementById('nav');
-  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 30));
-
-  // mobile menu
-  const burger = document.getElementById('burger');
-  const links = document.getElementById('navlinks');
-  burger.addEventListener('click', () => links.classList.toggle('open'));
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-
-  // reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: .14 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // enquiry -> mailto
-  document.getElementById('sendBtn').addEventListener('click', () => {
-    const g = id => (document.getElementById(id).value || '').trim();
-    const name = g('fname'), org = g('forg'), email = g('femail'), phone = g('fphone'), cat = g('fcat'), msg = g('fmsg');
-    const subject = `Supply Enquiry${cat ? ' — ' + cat : ''}${org ? ' (' + org + ')' : ''}`;
-    const body =
-      `Name: ${name}\nOrganisation: ${org}\nEmail: ${email}\nPhone: ${phone}\nCategory: ${cat}\n\nRequirement details:\n${msg}\n`;
-    window.location.href = `mailto:info@khankhansupplierstrade.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
-</script>
+<script src="assets/site.js?v=785d431a"></script>
 </body>
 </html>
